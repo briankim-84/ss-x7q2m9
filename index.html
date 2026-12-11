@@ -72,6 +72,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 /* 상단 */
 .top{position:absolute;top:0;left:0;right:0;z-index:6;padding-top:calc(10px + env(safe-area-inset-top))}
 .bar{display:flex;align-items:baseline;gap:9px;padding:0 16px 10px}
+.hubback{position:absolute;top:calc(7px + env(safe-area-inset-top));right:14px;z-index:10;display:none;font-size:12.5px;font-weight:600;color:#fff;text-decoration:none;padding:5px 11px;border-radius:999px;background:rgba(0,0,0,.38);border:1px solid rgba(255,255,255,.28)}
 .wordmark{font-family:var(--en);font-weight:800;font-size:19px;font-stretch:112%;letter-spacing:-.01em}
 .wordmark b{color:var(--mark)}
 .tagline{font-size:11px;color:var(--dim)}
@@ -262,6 +263,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   <section class="view" id="view-saved"></section>
   <section class="view" id="view-me"></section>
   <nav class="tabbar" id="tabbar"></nav>
+  <a class="hubback" id="hubback">← 오늘 할 일로</a>
 </div>
 
 <script type="module">
@@ -798,6 +800,14 @@ function scheduleFlush(){
     }catch(e){ console.warn("좋아요 전송 실패 — 다음 탭에서 다시 시도합니다.",e); }
   },1200);
 }
+</script>
+<script>
+/* 학생 허브에서 들어왔으면 돌아가는 버튼을 보여 줌 */
+(function(){ try{
+  var isHub=function(u){ try{ var x=new URL(u); return x.origin===location.origin && /^\/dea-m8q3\/[a-z]+-[a-z0-9]{4}\/(index\.html)?$/.test(x.pathname); }catch(e){ return false; } };
+  var hub=isHub(document.referrer) ? document.referrer : sessionStorage.getItem("dewb:hubref");
+  if(hub && isHub(hub)){ sessionStorage.setItem("dewb:hubref",hub); var a=document.getElementById("hubback"); a.href=hub; a.style.display="block"; }
+}catch(e){} })();
 </script>
 </body>
 </html>
