@@ -1,5 +1,5 @@
 {
-  "version": "3.22",
+  "version": "3.23",
   "handle": "DoEnglishwithBrian",
   "clips": [
     {
@@ -20070,6 +20070,2331 @@
           "useKo": "지금 이 순간에도 고치고 있어요.",
           "at": 11,
           "hl": "as we speak"
+        }
+      ]
+    },
+    {
+      "id": "ss178",
+      "src": "videos/178.mp4",
+      "source": "토크쇼",
+      "who": "오드리 누나·이재·REI AMI",
+      "cat": "singer",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#성장이야기"
+      ],
+      "poster": "posters/178.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "But I guess I was due for a cry the day of the premiere",
+          "ko": "근데 시사회 날엔 울 때가 됐었나 봐요."
+        },
+        {
+          "t": 2.9,
+          "en": "because literally five minutes into the film, I'm, like, bawling my eyes out.",
+          "ko": "영화 시작하고 딱 5분 만에 펑펑 울고 있었거든요."
+        },
+        {
+          "t": 7.9,
+          "en": "And it's weird, because the thing that got me was seeing kimbap, which is a Korean food,",
+          "ko": "신기한 게, 절 울린 게 김밥이었어요. 한국 음식인데요."
+        },
+        {
+          "t": 12.04,
+          "en": "it's like a Korean rice roll, animated on screen.",
+          "ko": "밥을 김에 만 거요. 그게 애니메이션으로 화면에 나오니까."
+        },
+        {
+          "t": 15.18,
+          "en": "Because, I mean, I just remember, I grew up... I was one of very few Korean kids in my school district.",
+          "ko": "어릴 때 생각이 났어요. 저희 학군에 한국 애가 몇 명 없었거든요."
+        },
+        {
+          "t": 21.52,
+          "en": "So I would pack my kimbap in my Barbie lunchbox, you know, my container,",
+          "ko": "그래서 바비 도시락통에 김밥을 싸 가서는"
+        },
+        {
+          "t": 27.84,
+          "en": "and I would just be sneaking little pieces one by one",
+          "ko": "하나씩 몰래몰래 꺼내 먹었어요."
+        },
+        {
+          "t": 31.02,
+          "en": "because I didn't want the stanky kimbap to be the reason why kids would, you know, alienate me.",
+          "ko": "냄새나는 김밥 때문에 애들이 절 따돌리는 게 싫었으니까요."
+        },
+        {
+          "t": 36.34,
+          "en": "And the kimchi. — Yeah, and just all the stinky foods.",
+          "ko": "김치도요. — 네, 냄새나는 음식은 전부 다요."
+        },
+        {
+          "t": 39.18,
+          "en": "I would just be like... — So you would hide your own lunch. — Yeah, I would hide it.",
+          "ko": "저는 막 이렇게… — 자기 도시락을 숨긴 거네요. — 네, 숨겼어요."
+        },
+        {
+          "t": 41.6,
+          "en": "And I would just, you know, like, one piece at a time, close, one piece at a time, close.",
+          "ko": "한 개 먹고 닫고, 또 한 개 먹고 닫고 그랬죠."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "due for ___",
+          "ko": "~할 때가 된",
+          "why": "한동안 안 해서 슬슬 할 차례가 왔다는 느낌이에요. 치과 검진, 휴가, 머리 자르기처럼 주기가 있는 일에 잘 붙습니다. 여기선 우는 것에 붙여서 '울 때도 됐지'라고 재치 있게 말했어요.",
+          "use": "I'm due for a haircut.",
+          "useKo": "나 머리 자를 때 됐어.",
+          "at": 0,
+          "hl": "due for a cry"
+        },
+        {
+          "chunk": "bawl my eyes out",
+          "ko": "펑펑 울다",
+          "why": "눈이 빠질 정도로 엉엉 우는 그림이에요. cry보다 훨씬 세고, 소리 내서 우는 느낌이 납니다. 영화 보고 운 얘기, 이별 얘기에서 자주 들려요.",
+          "use": "I bawled my eyes out at the ending.",
+          "useKo": "나 결말 보고 펑펑 울었어.",
+          "at": 1,
+          "hl": "bawling my eyes out"
+        },
+        {
+          "chunk": "one ___ at a time",
+          "ko": "한 번에 하나씩",
+          "why": "한꺼번에 하지 않고 차례로 하나씩 처리한다는 말이에요. 가운데에 step, day, person 같은 단어를 넣으면 돼요. 일이 몰려서 정신없을 때 스스로에게 하기도 좋습니다.",
+          "use": "Let's go through these one email at a time.",
+          "useKo": "이메일 하나씩 차근차근 보자.",
+          "at": 10,
+          "hl": "one piece at a time"
+        }
+      ]
+    },
+    {
+      "id": "ss179",
+      "src": "videos/179.mp4",
+      "source": "토크쇼",
+      "who": "크리스 에번스·크리스 헴스워스",
+      "cat": "actor",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#경험이야기"
+      ],
+      "poster": "posters/179.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "Do you guys rewatch the old films to prepare for the tour?",
+          "ko": "투어 준비하면서 옛날 영화들 다시 봐요?"
+        },
+        {
+          "t": 4.33,
+          "en": "You know what? I said this. We were just on a little bit of a world tour.",
+          "ko": "안 그래도 이 얘기 했는데요. 저희가 얼마 전에 월드 투어를 좀 했어요."
+        },
+        {
+          "t": 8.11,
+          "en": "We were in Korea and China. And I think it was in Korea, South Korea.",
+          "ko": "한국이랑 중국에 갔는데, 아마 한국에서였을 거예요."
+        },
+        {
+          "t": 12.07,
+          "en": "We landed. It was late. You got jet lag.",
+          "ko": "도착했더니 늦은 밤이고, 시차 때문에 잠은 안 오고."
+        },
+        {
+          "t": 14.49,
+          "en": "And in the hotel room, Infinity War was on.",
+          "ko": "호텔 방 TV에서 '인피니티 워'를 하더라고요."
+        },
+        {
+          "t": 18.37,
+          "en": "I haven't seen it since the premiere.",
+          "ko": "시사회 이후로 한 번도 안 봤거든요."
+        },
+        {
+          "t": 20.99,
+          "en": "And it's late, but I watched it. And I watched the whole thing and I was like, \"Man, this movie is great.\"",
+          "ko": "늦었는데 그냥 봤어요. 끝까지 다 보고는 '와, 이 영화 진짜 좋다' 했죠."
+        },
+        {
+          "t": 26.41,
+          "en": "And I was like, \"All right, I got to...\" — Oh, no, that's not the end of it. — But sure, we'll take it.",
+          "ko": "그러고 '자, 이제…' — 아, 얘기 아직 안 끝났어요. — 그래도 박수는 받을게요."
+        },
+        {
+          "t": 31.77,
+          "en": "And I was like, \"All right, it's late. I got to go to bed.\"",
+          "ko": "'늦었다, 이제 자야지' 했는데"
+        },
+        {
+          "t": 34.01,
+          "en": "And then Endgame started.",
+          "ko": "'엔드게임'이 시작하는 거예요."
+        },
+        {
+          "t": 36.87,
+          "en": "And I watched that. I went to bed about four in the morning. — Wow.",
+          "ko": "그것도 봤죠. 새벽 네 시쯤 잤어요. — 와."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "get jet lag",
+          "ko": "시차 때문에 고생하다",
+          "why": "비행기(jet)로 멀리 가서 몸이 뒤처진다(lag)는 말이에요. 증상을 콕 집어 말할 땐 have jet lag, 상태를 말할 땐 I'm jet-lagged도 많이 씁니다. 출장이나 여행 다녀와서 첫인사로 꺼내기 좋아요.",
+          "use": "I always get jet lag when I fly to the States.",
+          "useKo": "나는 미국 가면 꼭 시차로 고생해.",
+          "at": 3,
+          "hl": "got jet lag"
+        },
+        {
+          "chunk": "I haven't ___ since ___",
+          "ko": "~ 이후로 안 ~했어",
+          "why": "마지막으로 한 시점부터 지금까지 쭉 비어 있다는 걸 한 문장에 담아요. since 뒤에는 시점이나 사건을 넣습니다. It's been a while보다 언제가 마지막인지 또렷하게 전해져요.",
+          "use": "I haven't seen her since graduation.",
+          "useKo": "걔 졸업하고 한 번도 못 봤어.",
+          "at": 5,
+          "hl": "I haven't seen it since the premiere"
+        },
+        {
+          "chunk": "That's not the end of it",
+          "ko": "그게 끝이 아니야",
+          "why": "다 끝난 줄 알고 듣는 사람이 반응할 때 '더 있어' 하고 붙잡는 말이에요. 이야기에 반전을 줄 때도, 문제가 덜 해결됐을 때도 씁니다. 회의에서 That's not the end of it이라고 하면 후속 문제가 남았다는 뜻이 돼요.",
+          "use": "I lost my wallet, and that's not the end of it.",
+          "useKo": "나 지갑 잃어버렸는데, 그게 끝이 아니야.",
+          "at": 7,
+          "hl": "that's not the end of it"
+        }
+      ]
+    },
+    {
+      "id": "ss180",
+      "src": "videos/180.mp4",
+      "source": "토크쇼",
+      "who": "페드로 파스칼",
+      "cat": "actor",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#도전이야기"
+      ],
+      "poster": "posters/180.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "And I was just like, \"I want to... I want to see the show.\"",
+          "ko": "전 그냥 '나 그 공연 보고 싶어' 했어요."
+        },
+        {
+          "t": 4.16,
+          "en": "You just want to see it. — I want to attend the show.",
+          "ko": "그냥 보고 싶은 거죠. — 직접 가서 보고 싶었어요."
+        },
+        {
+          "t": 6.24,
+          "en": "And I didn't hear back.",
+          "ko": "근데 답이 없더라고요."
+        },
+        {
+          "t": 8.86,
+          "en": "And months went by.",
+          "ko": "그렇게 몇 달이 지났어요."
+        },
+        {
+          "t": 10.98,
+          "en": "And I think, like, right before the halftime show,",
+          "ko": "하프타임 쇼 바로 직전이었나,"
+        },
+        {
+          "t": 14.64,
+          "en": "I was like, \"Why don't I just shoot my shot,",
+          "ko": "'에라, 한번 질러나 보자."
+        },
+        {
+          "t": 16.52,
+          "en": "reach out to the person directly, and be like, 'Listen'?",
+          "ko": "그 사람한테 직접 연락해서 '있잖아' 해 보는 거야."
+        },
+        {
+          "t": 20.3,
+          "en": "Check the box so that I don't think back and be like,",
+          "ko": "할 건 해 봐야 나중에 돌아보면서"
+        },
+        {
+          "t": 23.4,
+          "en": "'Why didn't you... You missed the show. You missed a historical event,' you know?",
+          "ko": "'왜 안 했어, 그 공연을 놓쳤잖아, 역사적인 순간이었는데' 안 하지."
+        },
+        {
+          "t": 27.36,
+          "en": "And just do it.\"",
+          "ko": "그냥 하자' 했어요."
+        },
+        {
+          "t": 28.94,
+          "en": "So I reach out, they call me back in, like, 20 minutes.",
+          "ko": "연락했더니 20분 만에 전화가 오더라고요."
+        },
+        {
+          "t": 31.74,
+          "en": "And they're like, \"We want you to come to the show.\" \"Okay, cool.\"",
+          "ko": "'공연에 와 주세요' 하길래 '오케이, 좋죠' 했어요."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "hear back",
+          "ko": "답을 받다",
+          "why": "내가 먼저 연락해 놓고 돌아오는(back) 소식을 듣는 거예요. 면접 결과, 문의 메일, 부탁한 일의 답을 기다릴 때 딱 맞습니다. 누구한테인지 붙일 땐 hear back from을 써요.",
+          "use": "I applied last week but haven't heard back.",
+          "useKo": "지난주에 지원했는데 아직 연락이 없어.",
+          "at": 2,
+          "hl": "hear back"
+        },
+        {
+          "chunk": "months went by",
+          "ko": "몇 달이 지나갔다",
+          "why": "시간이 내 옆을 스쳐 지나가는(by) 그림이에요. days, weeks, years로 바꿔 쓰면 됩니다. passed보다 이야기하듯 말할 때 자연스러워요.",
+          "use": "Weeks went by and nobody fixed it.",
+          "useKo": "몇 주가 지나도록 아무도 안 고쳤어.",
+          "at": 3,
+          "hl": "months went by"
+        },
+        {
+          "chunk": "shoot my shot",
+          "ko": "한번 질러 보다",
+          "why": "농구에서 안 들어갈지 몰라도 일단 슛을 던지는 모습에서 나왔어요. 좋아하는 사람한테 고백하거나, 될지 모르는 자리에 지원할 때 씁니다. try보다 용기 내서 던져 보는 맛이 있어요.",
+          "use": "I shot my shot and asked her out.",
+          "useKo": "용기 내서 한번 만나자고 했어.",
+          "at": 5,
+          "hl": "shoot my shot"
+        }
+      ]
+    },
+    {
+      "id": "ss181",
+      "src": "videos/181.mp4",
+      "source": "토크쇼",
+      "who": "밀리 바비 브라운",
+      "cat": "actor",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#가족이야기"
+      ],
+      "poster": "posters/181.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "And how is... Now, I want to ask you, how's little Winnie, your dog, dealing with this new...",
+          "ko": "그리고… 이건 꼭 물어보고 싶었어요. 강아지 위니는 이 새로운 상황에 잘 적응하고 있어요?"
+        },
+        {
+          "t": 7.19,
+          "en": "You've met her. She's been on the show. — Yeah, she sat right here. — Yeah.",
+          "ko": "만나 보셨잖아요. 여기 나왔었는데. — 네, 바로 여기 앉았죠. — 맞아요."
+        },
+        {
+          "t": 13.13,
+          "en": "She's been... It's a hit to the ego. — It is? — Yeah.",
+          "ko": "걔한텐… 자존심에 타격이죠. — 그래요? — 네."
+        },
+        {
+          "t": 16.95,
+          "en": "I think she doesn't understand it. She hasn't acknowledged her presence.",
+          "ko": "아마 이해가 안 되나 봐요. 아기를 없는 사람 취급해요."
+        },
+        {
+          "t": 21.83,
+          "en": "But my daughter now has totally figured out that she's an animal.",
+          "ko": "근데 이제 딸은 위니가 동물이라는 걸 완전히 알아챘어요."
+        },
+        {
+          "t": 26.81,
+          "en": "You know, before, it was kind of like... They were also...",
+          "ko": "전에는 뭐랄까, 둘이 좀…"
+        },
+        {
+          "t": 29.57,
+          "en": "Winnie is... It's a power play for her. She knows what she's doing.",
+          "ko": "위니한텐… 이게 기싸움이에요. 다 알고 하는 거라니까요."
+        },
+        {
+          "t": 32.83,
+          "en": "She's like, \"I'm going to ignore you until you disappear,\" basically.",
+          "ko": "한마디로 '네가 사라질 때까지 무시할 거야' 이거죠."
+        },
+        {
+          "t": 36.61,
+          "en": "And I'm like, \"Winnie...\" I have sit-downs with her.",
+          "ko": "그래서 '위니야' 하고 앉혀 놓고 얘기해요."
+        },
+        {
+          "t": 39.35,
+          "en": "I'm like, \"She's not going anywhere now.\"",
+          "ko": "'얘 이제 어디 안 가' 하고요."
+        },
+        {
+          "t": 42.05,
+          "en": "But does Winnie think that she is a human? — Of course, yes.",
+          "ko": "위니는 자기가 사람인 줄 알아요? — 당연하죠."
+        },
+        {
+          "t": 46.51,
+          "en": "Winnie understands the English language. I don't think you understand.",
+          "ko": "위니는 영어를 알아들어요. 진짜라니까요."
+        },
+        {
+          "t": 50.05,
+          "en": "Last night, she took one of my daughter's bath toys and ran it up the stairs.",
+          "ko": "어젯밤엔 딸 목욕 장난감을 물고 계단 위로 튀었어요."
+        },
+        {
+          "t": 55.11,
+          "en": "And I said, \"I saw you do that.\"",
+          "ko": "제가 '너 하는 거 다 봤어' 했더니"
+        },
+        {
+          "t": 57.25,
+          "en": "And she poked her head around the corner and just death-stared me.",
+          "ko": "모퉁이에서 고개만 쏙 내밀고 절 죽일 듯이 노려봐요."
+        },
+        {
+          "t": 62.89,
+          "en": "She knew. She stopped on the stairs to be like, \"Yeah, that's right.",
+          "ko": "알고 한 거예요. 계단에 딱 멈춰서 '그래, 내가 그랬다."
+        },
+        {
+          "t": 66.37,
+          "en": "What are you going to do about it?\"",
+          "ko": "어쩔 건데?' 하는 거죠."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "a hit to the ego",
+          "ko": "자존심에 타격",
+          "why": "자존심이 한 방 얻어맞은 모습이에요. 크게 상처받은 것보다는 체면이 좀 깎인 정도에 가볍게 씁니다. take a hit to the ego처럼 동사 take와도 잘 붙어요.",
+          "use": "Losing to my little brother was a hit to the ego.",
+          "useKo": "남동생한테 진 건 자존심에 타격이었어.",
+          "at": 2,
+          "hl": "a hit to the ego"
+        },
+        {
+          "chunk": "a power play",
+          "ko": "기싸움, 주도권 잡기",
+          "why": "상대보다 위에 서려고 일부러 하는 행동을 말해요. 회의에 일부러 늦게 오거나 답장을 미루는 것도 여기 들어갑니다. 정치 뉴스부터 집안 얘기까지 두루 써요.",
+          "use": "Making us wait was just a power play.",
+          "useKo": "우리 기다리게 한 건 그냥 기싸움이었어.",
+          "at": 6,
+          "hl": "a power play"
+        },
+        {
+          "chunk": "not going anywhere",
+          "ko": "어디 안 가, 계속 있을 거야",
+          "why": "떠나거나 없어질 일이 없으니 받아들이라는 말이에요. 안심시킬 때는 '내가 옆에 있을게'가 되고, 경고할 때는 '피한다고 해결 안 돼'가 됩니다. 말투에 따라 온도가 확 달라져요.",
+          "use": "Take your time. I'm not going anywhere.",
+          "useKo": "천천히 해. 나 어디 안 가.",
+          "at": 9,
+          "hl": "not going anywhere"
+        }
+      ]
+    },
+    {
+      "id": "ss182",
+      "src": "videos/182.mp4",
+      "source": "토크쇼",
+      "who": "휴 잭맨",
+      "cat": "actor",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#경험이야기"
+      ],
+      "poster": "posters/182.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "Are you good at keeping secrets in general?",
+          "ko": "평소에 비밀 잘 지키는 편이에요?"
+        },
+        {
+          "t": 1.83,
+          "en": "I'm the worst. — Oh, you're not? — I'm the worst. I'm a bad liar.",
+          "ko": "최악이에요. — 아, 못 해요? — 최악이라니까요. 거짓말을 못 해요."
+        },
+        {
+          "t": 5.53,
+          "en": "I mean, for an actor, I make a living out of lying. I'm really, really bad at it.",
+          "ko": "배우면 거짓말로 먹고사는 건데, 진짜 너무 못해요."
+        },
+        {
+          "t": 9.53,
+          "en": "The worst time I had to lie, actually, was when I got the role of Wolverine.",
+          "ko": "제일 힘들었던 거짓말이 울버린 역 땄을 때예요."
+        },
+        {
+          "t": 14.57,
+          "en": "So this was...",
+          "ko": "그게 그러니까…"
+        },
+        {
+          "t": 21.09,
+          "en": "Shameless fishing. No, no, no.",
+          "ko": "박수 받으려고 한 말 맞아요. 아니, 아니에요."
+        },
+        {
+          "t": 24.01,
+          "en": "I went to Toronto. I auditioned. I got the part.",
+          "ko": "토론토에 가서 오디션을 보고, 역을 땄어요."
+        },
+        {
+          "t": 26.85,
+          "en": "I had to go back to L.A. to pick up my stuff.",
+          "ko": "짐 챙기러 LA에 다시 가야 했는데"
+        },
+        {
+          "t": 29.87,
+          "en": "And they said, \"We need you there tomorrow.\" They had started shooting.",
+          "ko": "'내일 당장 와야 돼요' 하더라고요. 촬영은 이미 시작했고요."
+        },
+        {
+          "t": 32.71,
+          "en": "So I went the next day, and they said, \"By the way, when you go back into customs,",
+          "ko": "그래서 다음 날 가는데 이러는 거예요. '참, 입국 심사 받을 때"
+        },
+        {
+          "t": 36.51,
+          "en": "just say that you're there for an audition.\"",
+          "ko": "그냥 오디션 보러 왔다고 하세요.'"
+        },
+        {
+          "t": 38.99,
+          "en": "And I said, \"Okay, but I have got the part, right? Because I just auditioned.\"",
+          "ko": "'네, 근데 저 붙은 거 맞죠? 오디션은 벌써 봤는데' 했더니"
+        },
+        {
+          "t": 43.21,
+          "en": "They said, \"No, no, we haven't got your visa. The visa hasn't come in time. It'll be fine.",
+          "ko": "'아니, 비자가 아직 안 나왔어요. 제때 못 받았는데 괜찮을 거예요."
+        },
+        {
+          "t": 47.25,
+          "en": "Just say it's an audition, and then we'll sort it out.\"",
+          "ko": "일단 오디션이라고 하면 나중에 저희가 해결할게요' 하더라고요."
+        },
+        {
+          "t": 49.61,
+          "en": "So this is, like, \"Midnight Express\" for me.",
+          "ko": "저한텐 거의 '미드나이트 익스프레스' 찍는 기분이었죠."
+        },
+        {
+          "t": 52.71,
+          "en": "I'm in the line, I'm waiting. \"It's an audition. It's just an audition. It's just an audition.\"",
+          "ko": "줄 서서 기다리면서 '오디션이다, 그냥 오디션이다, 오디션이다' 외우고요."
+        },
+        {
+          "t": 56.37,
+          "en": "I'm sweating, I'm sweating. The guy... I'm looking. The guy looks kind of nerdy. I think, \"Ah, I'm all right.\"",
+          "ko": "땀은 줄줄 나고, 심사관을 봤더니 순해 보이는 거예요. '아, 살았다' 했죠."
+        },
+        {
+          "t": 61.29,
+          "en": "And I get up there, and he goes, \"Hey, what are you here for?\"",
+          "ko": "제 차례가 돼서 갔더니 '무슨 일로 오셨어요?' 해요."
+        },
+        {
+          "t": 63.45,
+          "en": "And I said, \"Oh, just doing an audition.\" And he goes, \"Really?\"",
+          "ko": "'아, 그냥 오디션 보러요' 했더니 '그래요?' 하더니"
+        },
+        {
+          "t": 66.69,
+          "en": "I said, \"Yeah.\" And he goes, \"Well, that's funny, because you seemed to be here last week.",
+          "ko": "'네' 했더니 '이상하네요. 지난주에도 오셨던데."
+        },
+        {
+          "t": 70.63,
+          "en": "What were you here last week for?\"",
+          "ko": "지난주엔 왜 오셨어요?' 하는 거예요."
+        },
+        {
+          "t": 72.43,
+          "en": "And I'm, like, sweat just pouring down.",
+          "ko": "땀이 그냥 쏟아졌죠."
+        },
+        {
+          "t": 75.01,
+          "en": "And I literally then said, \"No, no, it's not an audition.",
+          "ko": "그러다 제가 '아니, 아니, 오디션 아니에요."
+        },
+        {
+          "t": 79.27,
+          "en": "I've got the part.\" I just broke. It was pathetic.",
+          "ko": "저 역 땄어요' 해 버렸어요. 바로 무너졌죠. 진짜 한심했어요."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "a bad liar",
+          "ko": "거짓말 못하는 사람",
+          "why": "'나쁜 거짓말쟁이'처럼 보이지만 거짓말 실력이 없다는 뜻이에요. a bad cook, a bad driver도 같은 원리로 서툰 사람을 가리킵니다. 표정에서 다 티 나는 친구한테 놀리듯 쓰기 좋아요.",
+          "use": "You're a bad liar. Your ears are turning red.",
+          "useKo": "너 거짓말 진짜 못한다. 귀 빨개졌어.",
+          "at": 1,
+          "hl": "a bad liar"
+        },
+        {
+          "chunk": "make a living out of ___",
+          "ko": "~로 먹고살다",
+          "why": "생계(a living)를 무언가에서 뽑아낸다는 그림이에요. 뒤에는 명사나 -ing를 넣습니다. 특이한 재주나 취미가 직업이 된 이야기에서 자주 나와요.",
+          "use": "She makes a living out of baking.",
+          "useKo": "걔는 빵 구워서 먹고살아.",
+          "at": 2,
+          "hl": "make a living out of lying"
+        },
+        {
+          "chunk": "sort it out",
+          "ko": "해결하다, 정리하다",
+          "why": "엉킨 걸 종류별로 가려내서 제자리에 놓는 느낌이에요. fix가 고장 난 걸 고치는 쪽이라면 이건 꼬인 상황을 푸는 쪽에 어울려요. 영국·호주 사람들이 특히 많이 씁니다.",
+          "use": "Don't worry, we'll sort it out tomorrow.",
+          "useKo": "걱정 마, 내일 우리가 해결할게.",
+          "at": 13,
+          "hl": "sort it out"
+        }
+      ]
+    },
+    {
+      "id": "ss183",
+      "src": "videos/183.mp4",
+      "source": "토크쇼",
+      "who": "레이철 맥애덤스",
+      "cat": "actor",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#친구이야기"
+      ],
+      "poster": "posters/183.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "Who were the blasts from the past?",
+          "ko": "오랜만에 나타난 옛 친구들은 누구였어요?"
+        },
+        {
+          "t": 2.83,
+          "en": "Um, well, a lot of my friends from theater camp.",
+          "ko": "음, 연극 캠프 친구들이 많이 왔어요."
+        },
+        {
+          "t": 6.37,
+          "en": "Really, as a kid? — Yeah. — Wow.",
+          "ko": "어릴 때요? — 네. — 와."
+        },
+        {
+          "t": 8.63,
+          "en": "My best friend from when we were three. — Wow.",
+          "ko": "세 살 때 제일 친했던 친구도요. — 와."
+        },
+        {
+          "t": 12.29,
+          "en": "Yeah, and we lost touch.",
+          "ko": "네, 연락이 끊겼었거든요."
+        },
+        {
+          "t": 14.21,
+          "en": "She moved away. You know, when you're a kid, like, you don't trade addresses.",
+          "ko": "걔가 이사를 갔어요. 어릴 땐 주소 주고받고 그러지 않잖아요."
+        },
+        {
+          "t": 18.87,
+          "en": "Just, like, one day the kids... Back in those days. — In those days, yeah.",
+          "ko": "그냥 어느 날 애들이… 그 시절엔요. — 그 시절엔 그랬죠."
+        },
+        {
+          "t": 21.85,
+          "en": "Now they're, yeah, right on the FaceTime with each other. — Right, right, right.",
+          "ko": "요즘은 바로 영상 통화를 하지만요. — 그러니까요."
+        },
+        {
+          "t": 25.89,
+          "en": "But so she just disappeared one day,",
+          "ko": "아무튼 걔가 어느 날 사라졌고,"
+        },
+        {
+          "t": 27.67,
+          "en": "and then years later I was in a theater company, a kids' theater camp,",
+          "ko": "몇 년 뒤에 제가 어린이 연극 캠프에 다녔는데"
+        },
+        {
+          "t": 33.61,
+          "en": "and I became friends with this girl, and she dropped me off at home one day,",
+          "ko": "어떤 애랑 친해졌어요. 하루는 걔가 집에 데려다주더니"
+        },
+        {
+          "t": 38.67,
+          "en": "and she said, \"I used to live across the street here.\"",
+          "ko": "'나 예전에 이 길 건너편에 살았어' 하는 거예요."
+        },
+        {
+          "t": 42.83,
+          "en": "And I said, \"Oh, okay.\"",
+          "ko": "전 '아, 그래?' 했죠."
+        },
+        {
+          "t": 45.87,
+          "en": "And she was like, \"Have you always lived in this house?\" I said, \"Yeah.\"",
+          "ko": "'너 계속 이 집에 살았어?' 하길래 '응' 했더니"
+        },
+        {
+          "t": 48.73,
+          "en": "She said, \"We were, like, best friends.\"",
+          "ko": "'우리 제일 친한 친구였잖아' 하더라고요."
+        },
+        {
+          "t": 51.23,
+          "en": "And I said, \"I don't remember you.\"",
+          "ko": "근데 전 '나 너 기억 안 나는데' 했어요."
+        },
+        {
+          "t": 55.15,
+          "en": "And then it did dawn on me. I mean, like, I feel... It was really weird.",
+          "ko": "그러다 문득 생각이 났어요. 진짜 이상했죠."
+        },
+        {
+          "t": 58.61,
+          "en": "Like, a few days later I was like, \"Oh, my long-lost...\"",
+          "ko": "며칠 뒤에야 '아, 내 옛날 그…!' 한 거예요."
+        },
+        {
+          "t": 61.65,
+          "en": "It took three days for you to figure that out.",
+          "ko": "그거 알아내는 데 사흘이 걸렸네요."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "lose touch",
+          "ko": "연락이 끊기다",
+          "why": "서로 닿아 있던 손이 떨어지는 그림이에요. 싸워서 끊은 것보다 바빠서 자연스럽게 멀어진 경우에 씁니다. 반대로 계속 연락하는 건 keep in touch예요.",
+          "use": "We lost touch after high school.",
+          "useKo": "고등학교 졸업하고 연락이 끊겼어.",
+          "at": 4,
+          "hl": "lost touch"
+        },
+        {
+          "chunk": "drop me off",
+          "ko": "(차로) 내려 주다",
+          "why": "가는 길에 나를 톡 떨어뜨려 놓고 간다는 느낌이에요. 태우러 오는 건 pick me up이라 둘을 짝으로 외우면 편해요. 택시 기사님한테도 그대로 쓸 수 있습니다.",
+          "use": "Can you drop me off at the station?",
+          "useKo": "나 역에 좀 내려 줄래?",
+          "at": 10,
+          "hl": "dropped me off"
+        },
+        {
+          "chunk": "dawn on me",
+          "ko": "문득 깨닫다",
+          "why": "새벽(dawn)이 밝아 오듯 머릿속이 서서히 환해지는 그림이에요. 주어 자리에 it을 두고 It dawned on me that으로 이어 갑니다. realize보다 '아, 그거였구나' 하는 순간이 살아 있어요.",
+          "use": "It dawned on me that I'd left the oven on.",
+          "useKo": "오븐 켜 놓고 나온 게 문득 생각났어.",
+          "at": 16,
+          "hl": "dawn on me"
+        }
+      ]
+    },
+    {
+      "id": "ss184",
+      "src": "videos/184.mp4",
+      "source": "토크쇼",
+      "who": "빌 게이츠",
+      "cat": "celeb",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#가족이야기"
+      ],
+      "poster": "posters/184.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "Yeah. What examples do you have of anything you remember of your mom being very influential in you?",
+          "ko": "네. 어머니가 정말 큰 영향을 줬다 싶은 일이 있어요?"
+        },
+        {
+          "t": 6.25,
+          "en": "Well, when other families had come over, you know, we'd talk about what their kids were up to,",
+          "ko": "다른 집 식구들이 놀러 오면 그 집 애들이 뭐 하고 지내는지 얘기하잖아요."
+        },
+        {
+          "t": 11.11,
+          "en": "and then after they left, my mom would say, \"Oh, they must feel terrible.",
+          "ko": "그분들이 가고 나면 어머니가 그래요. '아휴, 속상하겠다."
+        },
+        {
+          "t": 14.67,
+          "en": "Their kid didn't go to college,\" or, you know, \"They're not doing very well.\"",
+          "ko": "애가 대학을 안 갔대' 아니면 '걔는 잘 안 풀리나 봐'."
+        },
+        {
+          "t": 18.65,
+          "en": "And I'd be like, \"Oh, okay, I get what you want me to do.\" — Yeah. Oh, yeah, yeah.",
+          "ko": "그럼 전 '아, 나보고 어쩌라는 건지 알겠네' 했죠. — 그렇죠, 그렇죠."
+        },
+        {
+          "t": 23.29,
+          "en": "Yeah, that was a side way of saying, \"You better go to college.\" — Yeah.",
+          "ko": "'너 대학은 가라'를 돌려 말한 거네요. — 네."
+        },
+        {
+          "t": 26.13,
+          "en": "And then you went and dropped out. — I did.",
+          "ko": "근데 가서 중퇴를 했고요. — 그랬죠."
+        },
+        {
+          "t": 28.01,
+          "en": "Yeah, good for you. Good for you. — I went on leave, actually.",
+          "ko": "잘했어요, 잘했어. — 사실은 휴학한 거예요."
+        },
+        {
+          "t": 30.91,
+          "en": "Keep her on her toes. Yeah, you did.",
+          "ko": "어머니 긴장 좀 하시게요. 맞네요, 휴학."
+        },
+        {
+          "t": 32.59,
+          "en": "You actually wrote a nice letter to her that you went on leave.",
+          "ko": "휴학한다고 어머니께 편지도 다정하게 썼더라고요."
+        },
+        {
+          "t": 34.97,
+          "en": "You go, \"Oh, I'm starting a company with my buddy.\" — \"I might be back if it doesn't work.\"",
+          "ko": "'친구랑 회사 차려요' 하면서. — '안 되면 돌아올지도 몰라요' 했죠."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "what ___ are up to",
+          "ko": "~가 뭐 하고 지내는지",
+          "why": "up to는 요즘 손대고 있는 일을 가리켜요. What are you up to?라고 하면 근황을 묻는 인사가 되고, 문장 안에 넣으면 '뭐 하는지'가 됩니다. doing보다 친근하고 가벼워요.",
+          "use": "Tell me what your kids are up to these days.",
+          "useKo": "요즘 애들 뭐 하고 지내는지 얘기해 줘.",
+          "at": 1,
+          "hl": "what their kids were up to"
+        },
+        {
+          "chunk": "go on leave",
+          "ko": "휴직하다, 휴학하다",
+          "why": "완전히 그만두는 quit과 달리 돌아올 자리를 두고 잠깐 떠나는 거예요. maternity leave(출산 휴가), sick leave(병가)처럼 앞에 이유를 붙일 수 있습니다. 회사 이메일에서도 자주 보여요.",
+          "use": "She's going on leave next month.",
+          "useKo": "그분 다음 달에 휴직해요.",
+          "at": 7,
+          "hl": "went on leave"
+        },
+        {
+          "chunk": "keep someone on their toes",
+          "ko": "방심 못 하게 하다",
+          "why": "발끝으로 서서 언제든 움직일 준비를 한 모습이에요. 예측이 안 되는 아이나 상사, 까다로운 고객 이야기에 잘 어울립니다. 살짝 피곤하지만 덕분에 정신 차린다는 뉘앙스가 있어요.",
+          "use": "My toddler keeps me on my toes.",
+          "useKo": "우리 애 때문에 한시도 방심을 못 해.",
+          "at": 8,
+          "hl": "Keep her on her toes"
+        }
+      ]
+    },
+    {
+      "id": "ss185",
+      "src": "videos/185.mp4",
+      "source": "토크쇼",
+      "who": "캣츠아이",
+      "cat": "singer",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#공연이야기"
+      ],
+      "poster": "posters/185.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "But then your song \"Gnarly\" came out. — Yeah, yeah.",
+          "ko": "근데 'Gnarly'가 나왔잖아요. — 네, 네."
+        },
+        {
+          "t": 2.67,
+          "en": "All right? And you talk about this in the movie.",
+          "ko": "그렇죠? 영화에서도 이 얘기를 하던데요."
+        },
+        {
+          "t": 4.11,
+          "en": "At first, people were really undecided about the song.",
+          "ko": "처음엔 다들 이 노래를 두고 긴가민가했어요."
+        },
+        {
+          "t": 7.55,
+          "en": "They didn't really get into it. But then everything changed once they saw you perform it.",
+          "ko": "별로 안 꽂혔는데, 무대를 보고 나서 완전히 달라졌죠."
+        },
+        {
+          "t": 11.69,
+          "en": "Yeah. It was so, so crazy seeing that 180 switch.",
+          "ko": "네. 반응이 180도 바뀌는 걸 보는데 진짜 신기했어요."
+        },
+        {
+          "t": 15.87,
+          "en": "I feel like I haven't really seen that with, like, a song before.",
+          "ko": "노래 하나로 그렇게 되는 건 처음 본 것 같아요."
+        },
+        {
+          "t": 19.01,
+          "en": "Like, when we first heard the song, we were like, \"Oh my God, yes, we're so on board with it.\"",
+          "ko": "저희는 처음 들었을 때 '와, 이거지, 우린 무조건 찬성' 했거든요."
+        },
+        {
+          "t": 23.71,
+          "en": "But when we released it, people were like, \"This sucks.",
+          "ko": "근데 공개하니까 사람들은 '별로다."
+        },
+        {
+          "t": 26.85,
+          "en": "This is crazy. Like, what is this?\" — Yeah.",
+          "ko": "뭐야 이거, 이상해' 하는 거예요. — 네."
+        },
+        {
+          "t": 30.19,
+          "en": "But I think once they finally saw the visuals and the performance,",
+          "ko": "그러다 비주얼이랑 퍼포먼스를 보고 나서야"
+        },
+        {
+          "t": 33.17,
+          "en": "they finally saw the vision for it, and they were fully on board.",
+          "ko": "저희가 뭘 하려던 건지 알아보고 완전히 넘어온 거죠."
+        },
+        {
+          "t": 37.01,
+          "en": "So it was really cool to see.",
+          "ko": "그래서 보는데 진짜 좋았어요."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "undecided about ___",
+          "ko": "~를 두고 아직 마음을 못 정한",
+          "why": "좋다 싫다 결정(decide)이 안 난 상태예요. I don't know보다 '고민 중'이라는 느낌이 분명합니다. 메뉴, 진로, 투표까지 두루 쓸 수 있어요.",
+          "use": "I'm still undecided about the trip.",
+          "useKo": "여행 갈지 말지 아직 못 정했어.",
+          "at": 2,
+          "hl": "undecided about the song"
+        },
+        {
+          "chunk": "on board with ___",
+          "ko": "~에 찬성하는, 함께하는",
+          "why": "같은 배에 올라탄 그림이에요. 계획이나 아이디어에 동의하고 같이 가겠다는 뜻입니다. 회의에서 agree보다 팀 느낌이 나서 자주 들려요.",
+          "use": "Is everyone on board with the new plan?",
+          "useKo": "새 계획에 다들 동의하는 거죠?",
+          "at": 6,
+          "hl": "on board with it"
+        },
+        {
+          "chunk": "see the vision",
+          "ko": "뭘 하려는지 알아보다",
+          "why": "만든 사람 머릿속 그림이 이제 내 눈에도 보인다는 말이에요. 처음엔 이상해 보이던 옷이나 인테리어가 이해될 때 요즘 많이 씁니다. I see the vision 한마디면 칭찬이 돼요.",
+          "use": "It looked weird at first, but now I see the vision.",
+          "useKo": "처음엔 이상했는데 이제 뭘 하려는 건지 알겠어.",
+          "at": 10,
+          "hl": "saw the vision"
+        }
+      ]
+    },
+    {
+      "id": "ss186",
+      "src": "videos/186.mp4",
+      "source": "토크쇼",
+      "who": "콜린 패럴",
+      "cat": "actor",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#농담표현"
+      ],
+      "poster": "posters/186.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "You also, of course, you and Taylor collaborated.",
+          "ko": "참, 테일러랑 같이 작업도 했잖아요."
+        },
+        {
+          "t": 3.81,
+          "en": "But so this was... — Murder, most foul. Murder, most foul, yeah. — Top secret.",
+          "ko": "근데 이게… — 살인 사건급이었죠, 살인 사건급. — 극비였고요."
+        },
+        {
+          "t": 7.51,
+          "en": "And then when this came out, Emma was pretty upset. — She was, yeah.",
+          "ko": "근데 이게 공개되고 엠마가 꽤 서운해했다면서요. — 네, 그랬어요."
+        },
+        {
+          "t": 12.87,
+          "en": "Oh, those NDAs, Seth.",
+          "ko": "아, 그놈의 비밀 유지 계약이요."
+        },
+        {
+          "t": 15.37,
+          "en": "She couldn't believe it. All you've done is talk about this friendship,",
+          "ko": "엠마는 어이가 없었겠죠. 지금까지 내내 우리 우정이 어떻다 해 놓고"
+        },
+        {
+          "t": 18.77,
+          "en": "but you're letting us know right now you did not violate the NDA.",
+          "ko": "계약은 절대 안 어겼다고 지금 말씀하시는 거네요."
+        },
+        {
+          "t": 21.91,
+          "en": "It wasn't even the NDA. It was more just I wanted to surprise her, but it kind of backfired,",
+          "ko": "계약 때문도 아니었어요. 그냥 놀래 주고 싶었는데 역효과가 났죠."
+        },
+        {
+          "t": 26.45,
+          "en": "because I got a text from her when the video came out.",
+          "ko": "뮤직비디오가 나오니까 엠마한테 문자가 왔거든요."
+        },
+        {
+          "t": 28.25,
+          "en": "I forgot to tell her that it was coming out the day it was.",
+          "ko": "그날 나온다고 말해 주는 걸 깜빡했어요."
+        },
+        {
+          "t": 30.61,
+          "en": "And I got a text from her saying, \"You're in trouble.",
+          "ko": "문자가 왔는데 '너 큰일 났어."
+        },
+        {
+          "t": 33.19,
+          "en": "Is there... Is there something you want to tell me?\"",
+          "ko": "너 혹시… 나한테 할 말 없어?' 하더라고요."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "backfire",
+          "ko": "역효과가 나다",
+          "why": "총이 뒤로 터지는 모습에서 온 말이에요. 좋은 뜻으로 한 일이 오히려 나를 곤란하게 만들 때 씁니다. kind of를 앞에 붙이면 머쓱한 느낌이 더해져요.",
+          "use": "I tried to help, but it totally backfired.",
+          "useKo": "도와주려다가 완전 역효과 났어.",
+          "at": 6,
+          "hl": "backfired"
+        },
+        {
+          "chunk": "You're in trouble",
+          "ko": "너 큰일 났다",
+          "why": "혼나거나 곤란해질 상황이라는 경고예요. 친구 사이에선 장난 반 진담 반으로도 많이 씁니다. 더 세게 하려면 You're in big trouble이라고 해요.",
+          "use": "You ate Mom's cake? You're in trouble.",
+          "useKo": "엄마 케이크 먹었어? 너 큰일 났다.",
+          "at": 9,
+          "hl": "You're in trouble"
+        },
+        {
+          "chunk": "Is there something you want to tell me?",
+          "ko": "나한테 할 말 없어?",
+          "why": "이미 뭔가 알고 있으면서 스스로 털어놓으라고 기회를 주는 질문이에요. 부모님이나 연인이 쓰면 등골이 서늘해집니다. 부드러운 목소리로 하면 고민 있는지 묻는 말로도 쓸 수 있어요.",
+          "use": "You've been quiet all day. Is there something you want to tell me?",
+          "useKo": "너 오늘 종일 조용하네. 나한테 할 말 없어?",
+          "at": 10,
+          "hl": "Is there something you want to tell me?"
+        }
+      ]
+    },
+    {
+      "id": "ss187",
+      "src": "videos/187.mp4",
+      "source": "토크쇼",
+      "who": "로버트 패틴슨",
+      "cat": "actor",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#긴장표현"
+      ],
+      "poster": "posters/187.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "It's very good to see you. I did not see you at the Oscars, but I saw you on television.",
+          "ko": "진짜 반가워요. 오스카에서 직접은 못 봤는데 TV로는 봤어요."
+        },
+        {
+          "t": 7.09,
+          "en": "I saw you. — Oh, you did?",
+          "ko": "전 봤어요. — 아, 그래요?"
+        },
+        {
+          "t": 8.33,
+          "en": "I was sneaking up behind you, and I couldn't find a good opportunity to say hi. — Oh, wow.",
+          "ko": "뒤에서 슬금슬금 다가갔는데 인사할 타이밍을 못 잡았어요. — 와, 진짜요?"
+        },
+        {
+          "t": 12.37,
+          "en": "You're very light on your feet, I guess, yeah. Do you hate doing that?",
+          "ko": "발소리도 안 나게 다니시나 봐요. 그런 거 하기 싫어요?"
+        },
+        {
+          "t": 15.69,
+          "en": "You're presenting at the Oscars. That seems to me like something you would dislike.",
+          "ko": "오스카 시상하는 거요. 왠지 안 좋아할 것 같은데."
+        },
+        {
+          "t": 20.75,
+          "en": "I like it. — You do? — Yeah. — Okay.",
+          "ko": "좋아해요. — 그래요? — 네. — 그렇군요."
+        },
+        {
+          "t": 23.63,
+          "en": "It's kind of... It's just, like, really any kind of public appearance now.",
+          "ko": "그게… 요즘은 사람들 앞에 서는 거면 다 그래요."
+        },
+        {
+          "t": 27.83,
+          "en": "Like, for some reason, my anxiety just gets worse and worse and worse.",
+          "ko": "왠지 모르겠는데 불안이 점점 더 심해져요."
+        },
+        {
+          "t": 31.63,
+          "en": "And yeah, the Oscars... Actually, no, everything was fine.",
+          "ko": "오스카 때도… 아니다, 다 괜찮았거든요."
+        },
+        {
+          "t": 35.31,
+          "en": "And then Zendaya said to me just before we went on stage, she's like,",
+          "ko": "근데 무대 올라가기 직전에 젠데이야가 저한테"
+        },
+        {
+          "t": 38.33,
+          "en": "\"The vein in your forehead is really, really popping out right now.\"",
+          "ko": "'너 지금 이마 핏줄 진짜 엄청 튀어나왔어' 하는 거예요."
+        },
+        {
+          "t": 42.49,
+          "en": "And I was like, \"What?\" And they're like, \"And go.\"",
+          "ko": "'뭐?' 하는데 바로 '자, 나가세요' 하고요."
+        },
+        {
+          "t": 45.05,
+          "en": "And I was literally the entire time, I was trying to just calm myself down.",
+          "ko": "그래서 내내 진정하려고 애쓰기만 했어요."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "find a good opportunity",
+          "ko": "적당한 틈을 찾다",
+          "why": "말을 걸거나 부탁할 알맞은 때를 살피는 거예요. 뒤에 to 동사를 붙여서 무엇을 할 기회인지 말합니다. 끼어들기 어려웠다고 정중하게 변명할 때도 유용해요.",
+          "use": "I couldn't find a good opportunity to ask.",
+          "useKo": "물어볼 타이밍을 못 잡았어.",
+          "at": 2,
+          "hl": "find a good opportunity"
+        },
+        {
+          "chunk": "pop out",
+          "ko": "툭 튀어나오다",
+          "why": "안에 있던 게 톡 하고 바깥으로 나오는 소리가 들리는 말이에요. 핏줄, 눈, 단추, 광고 창까지 다 됩니다. 디자인 얘기에선 눈에 확 띈다는 뜻으로도 써요.",
+          "use": "An ad popped out of nowhere.",
+          "useKo": "광고가 갑자기 툭 튀어나왔어.",
+          "at": 10,
+          "hl": "popping out"
+        },
+        {
+          "chunk": "calm myself down",
+          "ko": "마음을 진정시키다",
+          "why": "흥분하거나 긴장한 나를 내가 다독이는 거예요. 남을 달랠 땐 calm him down처럼 가운데만 바꾸면 됩니다. 발표나 면접 전 이야기에서 바로 쓸 수 있어요.",
+          "use": "I took a deep breath to calm myself down.",
+          "useKo": "진정하려고 심호흡했어.",
+          "at": 12,
+          "hl": "calm myself down"
+        }
+      ]
+    },
+    {
+      "id": "ss188",
+      "src": "videos/188.mp4",
+      "source": "토크쇼",
+      "who": "잭 블랙",
+      "cat": "actor",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#가족이야기"
+      ],
+      "poster": "posters/188.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "That's... Were you there with her?",
+          "ko": "저건… 같이 가신 거예요?"
+        },
+        {
+          "t": 5.76,
+          "en": "No, my son is a big metalhead, and I took him and his friends for a full-on Metallica experience. — Yeah.",
+          "ko": "아뇨, 우리 아들이 메탈 광팬이라 친구들까지 데리고 메탈리카를 제대로 보여 주러 갔어요. — 네."
+        },
+        {
+          "t": 12.92,
+          "en": "And I don't know Celine Dion. I was like, \"Oh my God, look.\"",
+          "ko": "셀린 디온이랑 아는 사이는 아니고요. '세상에, 저기 봐' 했죠."
+        },
+        {
+          "t": 17.22,
+          "en": "We got good seats, obviously. Celine's right next to us.",
+          "ko": "자리가 좋긴 했죠. 바로 옆이 셀린이었으니까."
+        },
+        {
+          "t": 20.74,
+          "en": "And she was there with her metalhead sons. — Oh!",
+          "ko": "메탈 좋아하는 아들들이랑 왔더라고요. — 오!"
+        },
+        {
+          "t": 24.08,
+          "en": "And so we bonded a little bit. We talked a little bit, like,",
+          "ko": "그래서 좀 친해졌어요. 얘기도 조금 하고요."
+        },
+        {
+          "t": 27.48,
+          "en": "and I was thinking, \"She's headbanging so hard.",
+          "ko": "보면서 '헤드뱅잉 진짜 세게 하네."
+        },
+        {
+          "t": 31.94,
+          "en": "She's living vicariously through her son's love of metal.\"",
+          "ko": "아들의 메탈 사랑으로 대리만족하는구나' 했죠."
+        },
+        {
+          "t": 34.9,
+          "en": "I'm, like, legit metalhead, so. — Yeah.",
+          "ko": "전 진짜 메탈 팬이고요. — 네."
+        },
+        {
+          "t": 37.5,
+          "en": "I was thinking, maybe there's something here.",
+          "ko": "그러다 '이거 뭔가 되겠는데' 싶더라고요."
+        },
+        {
+          "t": 39.88,
+          "en": "Could you imagine me and Celine on Broadway? — Oh.",
+          "ko": "저랑 셀린이 브로드웨이에 선다고 상상해 봐요. — 오."
+        },
+        {
+          "t": 43.18,
+          "en": "In, like... in, like... — Yes, I can.",
+          "ko": "그러니까, 뭐랄까… — 상상돼요."
+        },
+        {
+          "t": 46.66,
+          "en": "Like, a full-on heavy metal rock opera. — Yes, I can.",
+          "ko": "제대로 된 헤비메탈 록 오페라요. — 상상된다니까요."
+        },
+        {
+          "t": 50.26,
+          "en": "Who would want tickets to that?",
+          "ko": "그 표 갖고 싶은 분?"
+        },
+        {
+          "t": 51.86,
+          "en": "Everyone would want tickets to that.",
+          "ko": "다들 갖고 싶죠."
+        },
+        {
+          "t": 54.92,
+          "en": "Have you discussed this with her seriously in any way?",
+          "ko": "이 얘기, 셀린이랑 진지하게 해 봤어요?"
+        },
+        {
+          "t": 58.3,
+          "en": "No, she has not returned any of my emails.",
+          "ko": "아뇨, 제 메일에 답을 한 번도 안 했어요."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "bond a little bit",
+          "ko": "조금 친해지다",
+          "why": "접착제로 붙듯 마음이 붙는다는 말이에요. 같이 뭔가를 겪거나 공통점을 찾았을 때 씁니다. 무엇 덕분인지는 bond over로 이어 붙이면 돼요.",
+          "use": "We bonded a little bit over coffee.",
+          "useKo": "커피 마시면서 좀 친해졌어.",
+          "at": 5,
+          "hl": "bonded a little bit"
+        },
+        {
+          "chunk": "live vicariously through ___",
+          "ko": "~를 통해 대리만족하다",
+          "why": "내가 직접 못 하는 걸 남의 경험으로 함께 누린다는 말이에요. 친구 여행 사진을 볼 때, 아이가 내 꿈을 대신 이룰 때 딱 맞습니다. 단어는 어려워 보여도 일상 대화에서 정말 자주 나와요.",
+          "use": "I live vicariously through your travel photos.",
+          "useKo": "네 여행 사진 보면서 대리만족해.",
+          "at": 7,
+          "hl": "living vicariously through"
+        },
+        {
+          "chunk": "return my emails",
+          "ko": "내 메일에 답하다",
+          "why": "받은 걸 돌려주듯 답장을 보낸다는 그림이에요. return my call이라고 하면 부재중 전화에 다시 걸어 주는 게 됩니다. 연락이 안 되는 사람 얘기할 때 부정문으로 많이 써요.",
+          "use": "He never returns my emails.",
+          "useKo": "걔는 내 메일에 답을 안 해.",
+          "at": 16,
+          "hl": "returned any of my emails"
+        }
+      ]
+    },
+    {
+      "id": "ss189",
+      "src": "videos/189.mp4",
+      "source": "토크쇼",
+      "who": "킬리언 머피",
+      "cat": "actor",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#가족이야기"
+      ],
+      "poster": "posters/189.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "Barry Keoghan plays your son.",
+          "ko": "배리 키오건이 아들로 나오죠."
+        },
+        {
+          "t": 2.3,
+          "en": "And can you explain real quick how you went about asking him if he would play your son?",
+          "ko": "아들 역 해 달라는 얘기를 어떻게 꺼냈는지 잠깐 들려줄래요?"
+        },
+        {
+          "t": 7.28,
+          "en": "So, gosh, he tells this anecdote way better than I do.",
+          "ko": "아, 이 얘긴 걔가 저보다 훨씬 재밌게 하는데."
+        },
+        {
+          "t": 10.84,
+          "en": "So, okay, so it was Father's Day.",
+          "ko": "그러니까, 그날이 아버지의 날이었어요."
+        },
+        {
+          "t": 13.84,
+          "en": "We know each other since \"Dunkirk,\" because he was, like, only a kid then.",
+          "ko": "'덩케르크' 때부터 아는 사이예요. 그땐 걔가 완전 애였죠."
+        },
+        {
+          "t": 17.22,
+          "en": "And so he texted me on Father's Day.",
+          "ko": "아버지의 날에 저한테 문자를 보낸 거예요."
+        },
+        {
+          "t": 21.08,
+          "en": "I had forgotten it was Father's Day, or nobody had let me know it was Father's Day.",
+          "ko": "전 까먹고 있었어요. 아니, 아무도 안 알려 준 거죠."
+        },
+        {
+          "t": 24.12,
+          "en": "I didn't get any... — Wait, this is a good time to say, like, you actually have children. — Yeah.",
+          "ko": "전 아무것도 못 받… — 잠깐, 이쯤에서 말해 두자면 진짜 자녀가 있으시잖아요. — 네."
+        },
+        {
+          "t": 30.6,
+          "en": "It very much should have been on them to tell you. — You would think.",
+          "ko": "그건 애들이 챙겨서 말해 줬어야죠. — 그래야 할 것 같죠?"
+        },
+        {
+          "t": 34.78,
+          "en": "Yeah, and I didn't get any... Anyway,",
+          "ko": "네, 근데 아무것도 못 받고… 아무튼,"
+        },
+        {
+          "t": 38.28,
+          "en": "Barry texted me very kindly and very nicely.",
+          "ko": "배리가 정말 다정하게 문자를 보냈어요."
+        },
+        {
+          "t": 41.52,
+          "en": "And he said, you know, \"Hey, Cil, how are you doing?\"",
+          "ko": "'킬리언 형, 잘 지내요?' 하고요."
+        },
+        {
+          "t": 44.04,
+          "en": "And then I said, \"I'll just say it to him now.\"",
+          "ko": "그래서 '지금 그냥 말해야겠다' 싶어서"
+        },
+        {
+          "t": 47.82,
+          "en": "So I texted him back and said, \"How do you want to play my son in 'Peaky Blinders'?\" — Yeah.",
+          "ko": "'피키 블라인더스에서 내 아들 할래?' 하고 답장했어요. — 네."
+        },
+        {
+          "t": 51.46,
+          "en": "And there was a sort of, you know, when you can see people are typing.",
+          "ko": "그 왜, 상대가 입력 중인 거 보이잖아요."
+        },
+        {
+          "t": 56.28,
+          "en": "And then he said, yeah, he was into it.",
+          "ko": "그러더니 좋다고, 하고 싶다고 하더라고요."
+        },
+        {
+          "t": 59.9,
+          "en": "That's great. Have you since told your sons that if they had said \"Happy Father's Day\" to you,",
+          "ko": "멋지네요. 그 뒤에 아드님들한테 얘기했어요? '아버지의 날 축하해요' 한마디만 했어도"
+        },
+        {
+          "t": 65.54,
+          "en": "they would have been in \"Peaky Blinders\"?",
+          "ko": "'피키 블라인더스'에 나왔을 거라고요."
+        },
+        {
+          "t": 68.06,
+          "en": "You're like, it went to the first person who said something to their dads. — Yeah, I'm easy that way.",
+          "ko": "아빠한테 제일 먼저 말한 사람한테 간 거라고. — 네, 제가 그런 데 약해요."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "go about ___ing",
+          "ko": "~에 착수하다, ~하는 방법을 밟다",
+          "why": "일을 어떤 순서와 방식으로 풀어 가는지에 초점을 둔 말이에요. How do I go about ~ing?라고 하면 '이거 어떻게 하면 돼요?'라는 정중한 질문이 됩니다. 관공서나 회사에서 절차 물을 때 아주 유용해요.",
+          "use": "How do I go about changing my flight?",
+          "useKo": "항공편 바꾸려면 어떻게 하면 돼요?",
+          "at": 1,
+          "hl": "went about asking"
+        },
+        {
+          "chunk": "let me know",
+          "ko": "알려 줘",
+          "why": "tell me보다 부담이 적고 부드러운 부탁이에요. 언제든 편할 때 말해 달라는 여유가 있어서 메일 마무리에도 많이 씁니다. 뒤에 if, when, what을 붙여 길게 이어 갈 수 있어요.",
+          "use": "Let me know when you get home.",
+          "useKo": "집에 도착하면 알려 줘.",
+          "at": 6,
+          "hl": "let me know"
+        },
+        {
+          "chunk": "It's on them to ___",
+          "ko": "~할 책임은 그쪽에 있어",
+          "why": "책임이나 할 일이 그 사람 어깨 위에(on) 얹혀 있는 그림이에요. should보다 누구 몫인지가 또렷합니다. It's on me라고만 하면 '내가 낼게'라는 뜻으로도 써요.",
+          "use": "It's on you to check the date.",
+          "useKo": "날짜 확인하는 건 네 몫이야.",
+          "at": 8,
+          "hl": "on them to tell you"
+        }
+      ]
+    },
+    {
+      "id": "ss190",
+      "src": "videos/190.mp4",
+      "source": "토크쇼",
+      "who": "제이슨 모모아",
+      "cat": "actor",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#가족이야기"
+      ],
+      "poster": "posters/190.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "And I know you stopped in L.A. to celebrate your son's... Is he 18? — 18th birthday.",
+          "ko": "아들 생일 축하해 주러 LA에 들렀다면서요. 열여덟 살인가요? — 열여덟 번째 생일이었죠."
+        },
+        {
+          "t": 4.94,
+          "en": "Is that wild? — That's crazy.",
+          "ko": "신기하죠? — 말도 안 돼요."
+        },
+        {
+          "t": 7.14,
+          "en": "I was a little late to New York, but, yeah, I've never missed a birthday.",
+          "ko": "뉴욕엔 좀 늦게 왔지만, 생일은 한 번도 빠진 적이 없어요."
+        },
+        {
+          "t": 11.82,
+          "en": "I've never missed one yet, so... — Would you do anything special?",
+          "ko": "아직 한 번도 안 빠졌죠. — 특별한 거 했어요?"
+        },
+        {
+          "t": 15.76,
+          "en": "Very special. We had a little private screening for him and all his friends.",
+          "ko": "아주 특별했죠. 아들이랑 친구들 다 불러서 우리끼리 시사회를 했어요."
+        },
+        {
+          "t": 19.32,
+          "en": "So they all, you know, it was, like, 75, 80 kids.",
+          "ko": "애들이 한 75명, 80명쯤 왔어요."
+        },
+        {
+          "t": 21.86,
+          "en": "Warner Brothers, they came to the lot. We got to watch it, so he was super nervous.",
+          "ko": "워너 브러더스 스튜디오로 와서 같이 봤는데, 걔가 엄청 긴장했어요."
+        },
+        {
+          "t": 25.72,
+          "en": "See what his teachers... because, obviously, he's missed a lot of school, so... — Yeah.",
+          "ko": "선생님들도 뭐라 하실지… 학교를 많이 빠졌으니까요. — 네."
+        },
+        {
+          "t": 29.62,
+          "en": "...hoping he gets a little bit of, you know... slack. — I don't know if anyone knows. He's in the movie.",
+          "ko": "…좀 봐주셨으면 해서요. — 모르는 분도 있을 텐데, 아들이 영화에 나와요."
+        },
+        {
+          "t": 33.82,
+          "en": "Yeah, yeah. He's actually in it. This is his first movie. — Yeah.",
+          "ko": "네, 진짜 나와요. 첫 영화예요. — 네."
+        },
+        {
+          "t": 36.58,
+          "en": "I did not know that was your son, by the way. He's fantastic. — Thank you.",
+          "ko": "전 아드님인 줄 몰랐어요. 정말 잘하던데요. — 고마워요."
+        },
+        {
+          "t": 39.72,
+          "en": "I just thought he was great in the movie. And then someone goes, \"That's Jason's son.\"",
+          "ko": "그냥 '저 친구 잘한다' 했는데 누가 '제이슨 아들이야' 하더라고요."
+        },
+        {
+          "t": 43.22,
+          "en": "I go, \"What?\" — It's crazy, man. — How did you...? — We, uh...",
+          "ko": "'뭐?' 했죠. — 그러니까요. — 어떻게 된 거예요? — 저희가, 어…"
+        },
+        {
+          "t": 47.06,
+          "en": "Well, he's always wanted to act, and he does, like...",
+          "ko": "걔가 늘 연기를 하고 싶어 했어요. 그래서…"
+        },
+        {
+          "t": 50.32,
+          "en": "He lives in Topanga. He does, like, community center, you know, theater and stuff like that. — Yeah.",
+          "ko": "토팽가에 사는데, 동네 문화 센터에서 연극 같은 걸 해요. — 네."
+        },
+        {
+          "t": 55.8,
+          "en": "And I just... It's such a hard business, and I just wanted to keep him out of it.",
+          "ko": "근데 이 바닥이 워낙 힘들잖아요. 전 안 들어왔으면 했어요."
+        },
+        {
+          "t": 60.16,
+          "en": "Yeah, he could do anything else. — Yeah.",
+          "ko": "그렇죠, 다른 거 뭐든 할 수 있는데. — 네."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "I've never missed a ___",
+          "ko": "~에 한 번도 빠진 적 없어",
+          "why": "miss는 놓치다, 빠지다예요. 생일, 수업, 경기처럼 꼭 챙기는 일을 자랑할 때 씁니다. 끝에 yet을 붙이면 앞으로도 그럴 거라는 의지가 보여요.",
+          "use": "I've never missed a class.",
+          "useKo": "나 수업 한 번도 안 빠졌어.",
+          "at": 2,
+          "hl": "I've never missed a birthday"
+        },
+        {
+          "chunk": "always wanted to ___",
+          "ko": "늘 ~하고 싶었어",
+          "why": "오래 품어 온 꿈이나 버킷 리스트를 말하는 틀이에요. I've를 앞에 붙여 '예전부터 지금까지 쭉'이라는 시간을 담습니다. 여행 계획이나 새 취미 이야기에 바로 쓸 수 있어요.",
+          "use": "I've always wanted to learn the drums.",
+          "useKo": "나 예전부터 드럼 배우고 싶었어.",
+          "at": 13,
+          "hl": "always wanted to act"
+        },
+        {
+          "chunk": "keep ___ out of it",
+          "ko": "~를 끌어들이지 않다",
+          "why": "안에 못 들어오게 바깥에 두는 그림이에요. 보호하려는 마음일 때도 있고, 싸움에 끼우지 말라는 뜻일 때도 있습니다. Keep me out of it이라고 하면 '난 빼 줘'가 돼요.",
+          "use": "This is between you two. Keep me out of it.",
+          "useKo": "둘이 알아서 해. 난 빼 줘.",
+          "at": 15,
+          "hl": "keep him out of it"
+        }
+      ]
+    },
+    {
+      "id": "ss191",
+      "src": "videos/191.mp4",
+      "source": "토크쇼",
+      "who": "에마 스톤",
+      "cat": "actor",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#가족이야기"
+      ],
+      "poster": "posters/191.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "And you bring your brother... does he come to... — You've met my brother before.",
+          "ko": "남동생을 데려가잖아요, 동생도 같이… — 제 동생 만나 보셨잖아요."
+        },
+        {
+          "t": 3.8,
+          "en": "Yeah, he's come with me to most everything, because he's so cool and so easy breezy.",
+          "ko": "네, 웬만한 덴 다 같이 가요. 애가 진짜 쿨하고 느긋하거든요."
+        },
+        {
+          "t": 8.9,
+          "en": "And it's just like, \"Oh, this is cool. Can we go home?\"",
+          "ko": "'오, 재밌네. 이제 집에 가면 안 돼?' 이래요."
+        },
+        {
+          "t": 12.18,
+          "en": "Like, he's just... he's not fazed by any of it.",
+          "ko": "그런 거에 전혀 끄떡을 안 해요."
+        },
+        {
+          "t": 14.84,
+          "en": "He doesn't freak out, like, when they said your name or anything?",
+          "ko": "이름 불렸을 때도 막 난리 안 쳤어요?"
+        },
+        {
+          "t": 16.48,
+          "en": "Not at all. No... oh, yes. That was the sweetest moment ever.",
+          "ko": "전혀요. 아니… 아, 맞다. 그때 진짜 뭉클했어요."
+        },
+        {
+          "t": 21.28,
+          "en": "Because I asked him to hold my hand.",
+          "ko": "제가 손 좀 잡아 달라고 했거든요."
+        },
+        {
+          "t": 23.14,
+          "en": "My little brother's my favorite person that's ever lived of all time. I love him so much.",
+          "ko": "전 세상에서 남동생이 제일 좋아요. 너무너무 사랑해요."
+        },
+        {
+          "t": 27.86,
+          "en": "And he's pretty great. But I asked him to hold my hand,",
+          "ko": "정말 괜찮은 애예요. 아무튼 손을 잡아 달라고 했는데"
+        },
+        {
+          "t": 34.32,
+          "en": "and when they said my name, he jumped up before me and was like, \"Oh!\"",
+          "ko": "제 이름이 불리니까 저보다 먼저 벌떡 일어나서 '오!' 한 거예요."
+        },
+        {
+          "t": 40.28,
+          "en": "And there's this picture from the back of the theater that my mom now has framed.",
+          "ko": "극장 뒤쪽에서 찍힌 사진이 있는데, 엄마가 액자로 만들어 놨어요."
+        },
+        {
+          "t": 43.14,
+          "en": "It's so sweet, because I'm still sitting down, but he's up.",
+          "ko": "너무 귀여워요. 전 아직 앉아 있는데 걔만 서 있거든요."
+        },
+        {
+          "t": 46.4,
+          "en": "And it was just like... — He was freaking out. — Yeah, and he's the most calm person,",
+          "ko": "그 순간이… — 동생이 난리가 났네요. — 네, 원래 세상 차분한 애인데."
+        },
+        {
+          "t": 50.64,
+          "en": "but that was really a sweet memory. That was, like, what I remember the very most.",
+          "ko": "진짜 예쁜 추억이에요. 그날 제일 기억에 남는 게 그거예요."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "easy breezy",
+          "ko": "느긋한, 편안한",
+          "why": "easy에 산들바람(breeze)을 붙여 운을 맞춘 말이에요. 성격이 태평한 사람한테도, 술술 풀리는 일에도 씁니다. easygoing보다 장난스럽고 가벼워요.",
+          "use": "The hike was easy breezy.",
+          "useKo": "등산 완전 편했어.",
+          "at": 1,
+          "hl": "easy breezy"
+        },
+        {
+          "chunk": "not fazed by ___",
+          "ko": "~에 끄떡없는",
+          "why": "faze는 당황하게 만든다는 말인데 거의 부정문으로만 써요. 큰 무대나 악플, 갑작스러운 일에도 흔들리지 않는 사람한테 어울립니다. 발음이 phase와 똑같으니 들을 때 헷갈리지 마세요.",
+          "use": "She's not fazed by the pressure.",
+          "useKo": "걔는 압박에도 끄떡없어.",
+          "at": 3,
+          "hl": "not fazed by any of it"
+        },
+        {
+          "chunk": "the sweetest moment ever",
+          "ko": "제일 뭉클한 순간",
+          "why": "최상급에 ever를 붙여 '살면서 겪은 것 중에'라는 무게를 실어요. sweet은 다정하고 마음 따뜻해지는 일을 두루 가리킵니다. moment 자리에 gift, thing, message를 넣어도 자연스러워요.",
+          "use": "My kids made me breakfast. It was the sweetest moment ever.",
+          "useKo": "애들이 아침을 차려 줬어. 진짜 뭉클했어.",
+          "at": 5,
+          "hl": "the sweetest moment ever"
+        }
+      ]
+    },
+    {
+      "id": "ss192",
+      "src": "videos/192.mp4",
+      "source": "토크쇼",
+      "who": "케이트 블란쳇",
+      "cat": "actor",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#농담표현"
+      ],
+      "poster": "posters/192.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "You have chickens and pigs. Is that a recent...",
+          "ko": "닭이랑 돼지 키우시잖아요. 그거 최근에…"
+        },
+        {
+          "t": 3.28,
+          "en": "I have chickens still. — Yes. — And I used to have pigs.",
+          "ko": "닭은 아직 있어요. — 네. — 돼지는 예전에 있었고요."
+        },
+        {
+          "t": 8.46,
+          "en": "What? — No, no. Actually, no, it's not what you think. I don't eat meat much.",
+          "ko": "네? — 아니, 아니에요. 그런 거 아니에요. 저 고기 잘 안 먹어요."
+        },
+        {
+          "t": 15.54,
+          "en": "So it was an exercise in vegetarianism. I thought, if we had pigs,",
+          "ko": "채식을 한번 해 보자는 거였어요. 돼지를 키우면"
+        },
+        {
+          "t": 19.78,
+          "en": "I would get the kids to bond with the pigs, and I would, ipso facto, turn my kids into vegetarians.",
+          "ko": "애들이 돼지랑 정이 들 거고, 그럼 자동으로 채식을 하게 되겠지 했죠."
+        },
+        {
+          "t": 26.62,
+          "en": "And so my little one was a kid pig whisperer. He loved them.",
+          "ko": "우리 막내가 돼지랑 말이 통하는 애였어요. 엄청 예뻐했죠."
+        },
+        {
+          "t": 30.64,
+          "en": "And then it was getting towards the end of their life.",
+          "ko": "그러다 돼지들이 갈 때가 다 돼 가는데"
+        },
+        {
+          "t": 33.34,
+          "en": "And I said... They were called Benson and Hedges, because my husband said, \"We're gonna smoke them.\"",
+          "ko": "아, 이름이 '벤슨'이랑 '헤지스'였어요. 담배 이름이요. 남편이 '훈제할 거니까' 해서요."
+        },
+        {
+          "t": 38.0,
+          "en": "You know... no, no, we really... We really worked hard on the vegetarian thing.",
+          "ko": "아니, 아니, 저희 진짜 채식에 공을 많이 들였어요."
+        },
+        {
+          "t": 43.7,
+          "en": "And then the kids... and in the end, you know, the pigs died and we turned them into sausages,",
+          "ko": "그러다 애들이… 결국 돼지들이 죽어서 소시지로 만들었는데,"
+        },
+        {
+          "t": 49.28,
+          "en": "and they were on the... It's awful. This is a terribly tragic story.",
+          "ko": "그게 상에… 끔찍하죠. 진짜 비극이에요."
+        },
+        {
+          "t": 53.6,
+          "en": "On Christmas morning, no less.",
+          "ko": "그것도 크리스마스 아침에요."
+        },
+        {
+          "t": 57.78,
+          "en": "And then we had the sausages on the table. I said, \"Kids, this is Benson and Hedges.\"",
+          "ko": "소시지를 상에 올려놓고 '얘들아, 얘네가 벤슨이랑 헤지스야' 했더니"
+        },
+        {
+          "t": 62.42,
+          "en": "And they went... No!",
+          "ko": "애들이… 헉!"
+        },
+        {
+          "t": 67.74,
+          "en": "And the kids said, \"The pigs from up at the top?\" And I thought, \"This is the moment.",
+          "ko": "'저 위에 살던 돼지들요?' 하는 거예요. 속으로 '드디어 이 순간이다."
+        },
+        {
+          "t": 71.8,
+          "en": "They're all gonna be vegetarians.\" — Yes. — \"Do we have any ketchup?\"",
+          "ko": "이제 다 채식하겠지' 했죠. — 그렇죠. — '케첩 있어요?' 하더라고요."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "It's not what you think",
+          "ko": "네가 생각하는 그런 거 아니야",
+          "why": "오해받기 딱 좋은 장면을 들켰을 때 튀어나오는 말이에요. 상대가 이미 결론을 내렸다는 걸 알고 막아서는 느낌입니다. 뒤에 바로 설명을 이어 가야 덜 수상해요.",
+          "use": "Wait, it's not what you think!",
+          "useKo": "잠깐, 그런 거 아니야!",
+          "at": 2,
+          "hl": "it's not what you think"
+        },
+        {
+          "chunk": "work hard on ___",
+          "ko": "~에 공들이다",
+          "why": "on 뒤에 힘을 쏟은 대상을 넣어요. work hard만 쓰면 그냥 열심히 일한 거고, on이 붙으면 무엇에 매달렸는지 보입니다. 발표 자료나 요리를 내놓으면서 쓰기 좋아요.",
+          "use": "I worked hard on this presentation.",
+          "useKo": "나 이 발표 진짜 공들였어.",
+          "at": 8,
+          "hl": "worked hard on"
+        },
+        {
+          "chunk": "towards the end of ___",
+          "ko": "~ 끝 무렵에",
+          "why": "끝을 향해(towards) 가고 있는 구간을 가리켜요. at the end of가 딱 마지막 지점이라면 이쪽은 그 앞의 흐릿한 시간대입니다. 영화, 회의, 한 달 뒤에 다 붙여 쓸 수 있어요.",
+          "use": "I fell asleep towards the end of the movie.",
+          "useKo": "영화 끝날 때쯤 잠들었어.",
+          "at": 6,
+          "hl": "towards the end of"
+        }
+      ]
+    },
+    {
+      "id": "ss193",
+      "src": "videos/193.mp4",
+      "source": "토크쇼",
+      "who": "줄리아 로버츠",
+      "cat": "actor",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#가족이야기"
+      ],
+      "poster": "posters/193.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "But speaking of music, I want to talk about this, because I heard that your daughter,",
+          "ko": "음악 얘기 나온 김에 이거 물어보고 싶었어요. 따님이"
+        },
+        {
+          "t": 5.16,
+          "en": "does she make playlists for you before you do movies?",
+          "ko": "영화 들어가기 전에 플레이리스트를 만들어 준다면서요?"
+        },
+        {
+          "t": 7.56,
+          "en": "She and my husband both have such an incredible, just curated catalog of music that they find,",
+          "ko": "딸이랑 남편 둘 다 음악을 진짜 잘 골라서 모아 놔요."
+        },
+        {
+          "t": 15.52,
+          "en": "and it's so fantastic and unusual,",
+          "ko": "정말 좋고 흔치 않은 곡들이에요."
+        },
+        {
+          "t": 18.72,
+          "en": "and she makes me a playlist on the first day of every movie that I do.",
+          "ko": "그리고 딸이 제 영화 첫 촬영 날마다 플레이리스트를 만들어 줘요."
+        },
+        {
+          "t": 25.56,
+          "en": "Does she know, like, your character going in, and that's how she curates?",
+          "ko": "맡은 역할을 미리 알고 거기 맞춰서 고르는 거예요?"
+        },
+        {
+          "t": 28.66,
+          "en": "No, it's for me. It's for me. It's for me riding in the car to work,",
+          "ko": "아뇨, 저를 위한 거예요. 촬영장 가는 차 안에서 들으라고요."
+        },
+        {
+          "t": 32.4,
+          "en": "and it's, you know... but it's so great, and they're all so different and eclectic.",
+          "ko": "근데 진짜 좋아요. 다 다르고 장르도 다양하고요."
+        },
+        {
+          "t": 37.78,
+          "en": "And she had made a playlist for a friend's birthday dinner that we had that she wasn't able to come to.",
+          "ko": "한번은 친구 생일 저녁 모임에 자기는 못 온다고 플레이리스트를 만들어 줬어요."
+        },
+        {
+          "t": 44.44,
+          "en": "So that was sort of her contribution to the dinner party.",
+          "ko": "그게 딸 나름대로 모임에 보탠 거죠."
+        },
+        {
+          "t": 46.86,
+          "en": "And we had friends over for dinner last night, and I put that on,",
+          "ko": "어젯밤에 친구들을 집에 불러서 저녁을 먹는데 그걸 틀었더니"
+        },
+        {
+          "t": 53.56,
+          "en": "and in the middle of dinner, one of them was like, \"Whose music is this?",
+          "ko": "밥 먹다가 한 명이 '이거 누구 음악이야?"
+        },
+        {
+          "t": 59.12,
+          "en": "This is good stuff happening here.\"",
+          "ko": "선곡 진짜 좋다' 하더라고요."
+        },
+        {
+          "t": 62.32,
+          "en": "Did you claim it?",
+          "ko": "본인이 했다고 했어요?"
+        },
+        {
+          "t": 64.16,
+          "en": "You're like, \"Yeah, I am amazing. It's all me.\"",
+          "ko": "'그래, 내가 좀 대단해. 다 내가 한 거야' 하고요."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "make me a playlist",
+          "ko": "나한테 플레이리스트를 만들어 주다",
+          "why": "make 뒤에 받는 사람을 먼저, 물건을 나중에 놓는 순서예요. make me coffee, make her a cake처럼 그대로 바꿔 쓸 수 있습니다. for me를 뒤에 붙이는 것보다 말이 짧고 자연스러워요.",
+          "use": "Can you make me a playlist for the drive?",
+          "useKo": "나 운전할 때 들을 플레이리스트 좀 만들어 줄래?",
+          "at": 4,
+          "hl": "makes me a playlist"
+        },
+        {
+          "chunk": "have friends over",
+          "ko": "친구들을 집에 부르다",
+          "why": "over는 우리 집 쪽으로 건너오는 느낌이에요. invite보다 편해서 그냥 놀러 오라고 할 때 어울립니다. 뒤에 for dinner, for drinks를 붙이면 무엇 하러 오는지까지 말할 수 있어요.",
+          "use": "We're having friends over on Saturday.",
+          "useKo": "토요일에 친구들 집에 부르기로 했어.",
+          "at": 10,
+          "hl": "had friends over"
+        },
+        {
+          "chunk": "claim it",
+          "ko": "자기 거라고 하다",
+          "why": "주인 없는 물건이나 공을 두고 '내 거야' 하고 손드는 거예요. 공항에서 짐 찾는 baggage claim도 같은 단어입니다. 남이 한 일을 슬쩍 가져갈 때도 장난스럽게 써요.",
+          "use": "Nobody claimed the umbrella, so I took it.",
+          "useKo": "우산 주인이 안 나타나서 내가 가져왔어.",
+          "at": 13,
+          "hl": "claim it"
+        }
+      ]
+    },
+    {
+      "id": "ss194",
+      "src": "videos/194.mp4",
+      "source": "토크쇼",
+      "who": "마크 월버그",
+      "cat": "actor",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#도전이야기"
+      ],
+      "poster": "posters/194.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "Would you talk... If you had never left Boston, is that what you would sound like?",
+          "ko": "말투가… 보스턴을 안 떠났으면 지금도 그 말투였을까요?"
+        },
+        {
+          "t": 4.0,
+          "en": "Oh, 1,000%.",
+          "ko": "아, 1,000퍼센트요."
+        },
+        {
+          "t": 6.0,
+          "en": "I'd probably have a little bit of a lisp or whistle, because I might have lost a tooth or two.",
+          "ko": "말할 때 바람도 좀 샜을걸요. 이가 한두 개는 나갔을 테니까."
+        },
+        {
+          "t": 10.7,
+          "en": "But, um, I think, uh... Yeah, I mean, it was, when I started acting,",
+          "ko": "근데 음… 연기를 시작하고 보니까"
+        },
+        {
+          "t": 14.74,
+          "en": "it was like, \"Nobody talks like this. I need to figure out how to get rid of this accent.\"",
+          "ko": "'아무도 이렇게 말을 안 하네. 이 억양 없앨 방법을 찾아야겠다' 싶었죠."
+        },
+        {
+          "t": 19.22,
+          "en": "Right, yeah, yeah. — And then as I started getting rid of the accent,",
+          "ko": "그렇죠, 네. — 그러다 억양이 슬슬 없어지니까"
+        },
+        {
+          "t": 21.86,
+          "en": "I was like, \"Yeah, no, I'll never play a Boston guy.\"",
+          "ko": "'됐다, 보스턴 사람 역은 절대 안 할 거야' 했는데"
+        },
+        {
+          "t": 23.5,
+          "en": "And, of course, some of my best films all take place in Boston, so...",
+          "ko": "당연히 제 대표작들은 죄다 보스턴이 배경이에요."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "figure out how to ___",
+          "ko": "~하는 방법을 알아내다",
+          "why": "모르는 상태에서 이리저리 해 보며 답을 찾는 과정이 담겨 있어요. find a way보다 머리를 굴리는 느낌이 강합니다. 새 앱, 새 기계, 새 동네 어디에나 붙일 수 있어요.",
+          "use": "I can't figure out how to turn this off.",
+          "useKo": "이거 어떻게 끄는지 모르겠어.",
+          "at": 4,
+          "hl": "figure out how to"
+        },
+        {
+          "chunk": "get rid of ___",
+          "ko": "~를 없애다",
+          "why": "원치 않는 걸 내 손에서 떼어 내는 말이에요. 물건을 버릴 때도, 습관이나 통증을 없앨 때도 씁니다. throw away는 쓰레기통에 넣는 것만 뜻해서 이쪽이 훨씬 넓어요.",
+          "use": "I need to get rid of this cough.",
+          "useKo": "이 기침 좀 떨어졌으면 좋겠어.",
+          "at": 4,
+          "hl": "get rid of"
+        },
+        {
+          "chunk": "take place in ___",
+          "ko": "~가 배경이다, ~에서 열리다",
+          "why": "영화나 소설의 무대를 말할 때 쓰는 기본 표현이에요. 행사나 회의가 열린다는 뜻도 됩니다. happen이 우연히 벌어진 일에 가깝다면 이쪽은 정해진 장소와 시간이 떠올라요.",
+          "use": "The story takes place in Seoul.",
+          "useKo": "그 이야기는 서울이 배경이야.",
+          "at": 7,
+          "hl": "take place in"
+        }
+      ]
+    },
+    {
+      "id": "ss195",
+      "src": "videos/195.mp4",
+      "source": "토크쇼",
+      "who": "케빈 하트",
+      "cat": "actor",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#도전이야기"
+      ],
+      "poster": "posters/195.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "I want to go back, man. I literally, I want to go every year.",
+          "ko": "또 가고 싶어요. 진짜로 매년 가고 싶어요."
+        },
+        {
+          "t": 2.69,
+          "en": "It was the most fun that I've ever had.",
+          "ko": "살면서 제일 재밌었어요."
+        },
+        {
+          "t": 4.97,
+          "en": "I have so much respect for the game, appreciation for the game. — Yeah.",
+          "ko": "골프라는 스포츠를 정말 존경하고 고맙게 생각해요. — 네."
+        },
+        {
+          "t": 7.87,
+          "en": "I'm enjoying the game in my older years.",
+          "ko": "나이 들어서야 제대로 즐기고 있죠."
+        },
+        {
+          "t": 11.03,
+          "en": "And, man, I'm mad that it took me this long to find a game. You know, I'm 47.",
+          "ko": "이제야 찾은 게 진짜 억울해요. 저 마흔일곱이거든요."
+        },
+        {
+          "t": 14.67,
+          "en": "I wish I had started playing way earlier. I would've been in the pros.",
+          "ko": "훨씬 일찍 시작할걸 그랬어요. 그럼 프로가 됐을 텐데."
+        },
+        {
+          "t": 16.65,
+          "en": "Good things happen to good... You would, yeah.",
+          "ko": "좋은 일은 좋은 사람한테… 그럼요, 됐겠죠."
+        },
+        {
+          "t": 21.9,
+          "en": "Yes. — No, that wasn't a joke.",
+          "ko": "네. — 아니, 농담 아니었는데요."
+        },
+        {
+          "t": 24.33,
+          "en": "No, they're laughing at something else.",
+          "ko": "아뇨, 다른 거 보고 웃는 거예요."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "have so much respect for ___",
+          "ko": "~를 정말 존경하다",
+          "why": "존경심을 가득 갖고 있다는 말이라 I respect보다 훨씬 진심이 실려요. 사람뿐 아니라 직업이나 스포츠에도 붙입니다. 감사 인사나 소감 말할 때 품위 있게 들려요.",
+          "use": "I have so much respect for nurses.",
+          "useKo": "간호사분들 정말 존경해요.",
+          "at": 2,
+          "hl": "have so much respect for"
+        },
+        {
+          "chunk": "It took me this long to ___",
+          "ko": "~하는 데 이렇게 오래 걸렸어",
+          "why": "뒤늦게 해낸 일을 아쉬워하거나 웃으며 말하는 틀이에요. this long에는 '이제서야'라는 탄식이 들어 있습니다. I can't believe를 앞에 붙이면 감정이 더 살아나요.",
+          "use": "I can't believe it took me this long to try it.",
+          "useKo": "이걸 이제야 해 보다니 믿기지가 않아.",
+          "at": 4,
+          "hl": "it took me this long to"
+        },
+        {
+          "chunk": "That wasn't a joke",
+          "ko": "농담 아니었어",
+          "why": "진지하게 말했는데 상대가 웃을 때 정색하며 던지는 말이에요. 진짜로 서운할 때도, 일부러 정색해서 더 웃길 때도 씁니다. I'm serious보다 상황이 머쓱해지는 맛이 있어요.",
+          "use": "Why are you laughing? That wasn't a joke.",
+          "useKo": "왜 웃어? 농담 아니었는데.",
+          "at": 7,
+          "hl": "that wasn't a joke"
+        }
+      ]
+    },
+    {
+      "id": "ss196",
+      "src": "videos/196.mp4",
+      "source": "인터뷰",
+      "who": "티파니 영",
+      "cat": "korean",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#인터뷰영어",
+        "#일상대화"
+      ],
+      "poster": "posters/196.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "At this point, usually, I'd probably go out, hang out with friends.",
+          "ko": "이때쯤이면 보통 나가서 친구들이랑 놀 거예요."
+        },
+        {
+          "t": 3.84,
+          "en": "8 p.m. Meet friends for dinner, have a drink, have good food, good conversation.",
+          "ko": "저녁 8시. 친구들 만나서 저녁 먹고, 한잔하고, 맛있는 거 먹으면서 얘기해요."
+        },
+        {
+          "t": 9.68,
+          "en": "10 p.m. I need to hit the gym.",
+          "ko": "밤 10시. 운동하러 가야 해요."
+        },
+        {
+          "t": 11.58,
+          "en": "Just had the Pilates instructor call me. He's like, \"When are you gonna come in?\"",
+          "ko": "방금 필라테스 선생님한테 전화가 왔어요. '언제 나오실 거예요?' 하고요."
+        },
+        {
+          "t": 15.0,
+          "en": "And I was like, \"I won't be able to till March 17th, but I will be there.\"",
+          "ko": "'3월 17일까진 못 가는데, 꼭 갈게요' 했죠."
+        },
+        {
+          "t": 19.28,
+          "en": "At this point, I'm ready to kind of relax and unwind and go home.",
+          "ko": "이쯤 되면 이제 쉬면서 긴장 풀고 집에 가고 싶어요."
+        },
+        {
+          "t": 23.66,
+          "en": "11 p.m. When I come home, any form of me relaxing, shoes come off first.",
+          "ko": "밤 11시. 집에 오면 쉬는 건 일단 신발부터 벗고 시작이에요."
+        },
+        {
+          "t": 28.44,
+          "en": "Change into my PJs, and then I have my turban on, my big, gigantic bow turban.",
+          "ko": "잠옷으로 갈아입고 터번을 써요. 리본 달린 엄청 큰 거요."
+        },
+        {
+          "t": 34.44,
+          "en": "And we go straight into erasing all my makeup, because your skin needs time to breathe.",
+          "ko": "그리고 바로 화장을 싹 지워요. 피부도 숨 쉴 시간이 필요하잖아요."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "hit the gym",
+          "ko": "운동하러 가다",
+          "why": "hit은 어떤 장소로 바로 향한다는 가벼운 말이에요. hit the road(출발하다), hit the beach도 같은 느낌입니다. go to the gym보다 의욕 있게 들려요.",
+          "use": "I'm going to hit the gym after work.",
+          "useKo": "나 퇴근하고 운동하러 갈 거야.",
+          "at": 2,
+          "hl": "hit the gym"
+        },
+        {
+          "chunk": "relax and unwind",
+          "ko": "푹 쉬며 긴장을 풀다",
+          "why": "unwind는 팽팽하게 감긴 실을 스르르 푸는 그림이에요. relax와 짝으로 붙어 다니면서 하루의 피로를 내려놓는 느낌을 줍니다. 퇴근 후나 휴가 계획을 말할 때 잘 어울려요.",
+          "use": "I need a weekend to relax and unwind.",
+          "useKo": "주말에 푹 쉬면서 좀 풀어야겠어.",
+          "at": 5,
+          "hl": "relax and unwind"
+        },
+        {
+          "chunk": "need time to breathe",
+          "ko": "숨 돌릴 시간이 필요하다",
+          "why": "피부가 숨 쉰다는 말 그대로도 되고, 바쁜 사람이 여유가 필요하다는 뜻으로도 써요. 일정이 빽빽할 때 부드럽게 거절하는 말이 됩니다. I'm busy보다 솔직하고 상대도 이해하기 쉬워요.",
+          "use": "I've had back-to-back meetings. I need time to breathe.",
+          "useKo": "회의가 줄줄이 있었어. 숨 좀 돌려야겠어.",
+          "at": 8,
+          "hl": "needs time to breathe"
+        }
+      ]
+    },
+    {
+      "id": "ss197",
+      "src": "videos/197.mp4",
+      "source": "토크쇼",
+      "who": "루이스 카팔디",
+      "cat": "singer",
+      "band": {
+        "top": 0.294,
+        "bottom": 0.706
+      },
+      "tags": [
+        "#토크쇼영어",
+        "#공연이야기"
+      ],
+      "poster": "posters/197.jpg",
+      "cues": [
+        {
+          "t": 0.0,
+          "en": "\"Lewis Capaldi is back, and his return made for one of the most emotional Glastonbury moments of the weekend.\"",
+          "ko": "'루이스 카팔디가 돌아왔다. 그의 복귀는 이번 글래스턴베리에서 가장 뭉클한 순간이었다.'"
+        },
+        {
+          "t": 5.48,
+          "en": "Congratulations. — Thank you, man. — That's a lot of good stuff.",
+          "ko": "축하해요. — 고마워요. — 좋은 얘기가 가득하네요."
+        },
+        {
+          "t": 9.18,
+          "en": "Oh, man. A lot of... a lot of emotions.",
+          "ko": "와, 진짜. 참 여러 감정이 들었어요."
+        },
+        {
+          "t": 12.74,
+          "en": "Yeah, a lot of emotion. How did that feel for you?",
+          "ko": "그러게요, 뭉클했죠. 본인은 어땠어요?"
+        },
+        {
+          "t": 15.66,
+          "en": "It was terrifying.",
+          "ko": "무서웠어요."
+        },
+        {
+          "t": 17.66,
+          "en": "It was hot... It was most... It was a hot...",
+          "ko": "더웠고… 제일… 더운…"
+        },
+        {
+          "t": 19.8,
+          "en": "In the lead-up to it, I was like, \"This is...\" — The worst thing.",
+          "ko": "공연 앞두고는 '이건 진짜…' — 최악이다."
+        },
+        {
+          "t": 23.14,
+          "en": "\"Horrific. I made a terrible decision.\" — Yeah.",
+          "ko": "'끔찍해. 내가 왜 한다고 했을까' 했어요. — 네."
+        },
+        {
+          "t": 25.04,
+          "en": "And then I went out, and then we did it, and it was really beautiful and lovely,",
+          "ko": "근데 막상 나가서 해 보니까 정말 아름답고 좋았어요."
+        },
+        {
+          "t": 28.36,
+          "en": "and it went exactly as how I hoped.",
+          "ko": "딱 바라던 대로 됐고요."
+        },
+        {
+          "t": 30.2,
+          "en": "And it was, um, yeah, probably the best day of my life.",
+          "ko": "아마 제 인생 최고의 날이었을 거예요."
+        },
+        {
+          "t": 33.36,
+          "en": "You think so? — Yeah, yeah, yeah. Thank you. Thank you.",
+          "ko": "그 정도예요? — 네, 네. 고마워요, 고마워요."
+        }
+      ],
+      "picks": [
+        {
+          "chunk": "in the lead-up to ___",
+          "ko": "~을 앞두고",
+          "why": "큰일로 이어지는(lead up) 준비 기간을 통째로 가리켜요. before는 단순히 이전이고, 이쪽은 긴장과 준비가 쌓여 가는 느낌이 납니다. 시험, 결혼식, 선거 이야기에 자주 붙어요.",
+          "use": "I barely slept in the lead-up to the exam.",
+          "useKo": "시험 앞두고 거의 못 잤어.",
+          "at": 6,
+          "hl": "the lead-up to it"
+        },
+        {
+          "chunk": "make a terrible decision",
+          "ko": "최악의 결정을 하다",
+          "why": "결정은 영어에서 do가 아닌 make와 짝이에요. terrible 자리에 big, quick, good을 넣어 바꿔 쓰면 됩니다. 후회할 때 웃으면서 말하면 분위기가 풀려요.",
+          "use": "I made a terrible decision and cut my own bangs.",
+          "useKo": "최악의 결정을 했어. 앞머리를 내가 잘랐거든.",
+          "at": 7,
+          "hl": "made a terrible decision"
+        },
+        {
+          "chunk": "the best day of my life",
+          "ko": "내 인생 최고의 날",
+          "why": "결혼식, 합격, 콘서트처럼 잊지 못할 하루에 쓰는 말이에요. probably를 붙이면 과장이 줄고 더 진솔하게 들립니다. day 대신 trip, meal을 넣어도 자연스러워요.",
+          "use": "That concert was the best day of my life.",
+          "useKo": "그 콘서트 간 날이 내 인생 최고의 날이었어.",
+          "at": 10,
+          "hl": "the best day of my life"
         }
       ]
     }
